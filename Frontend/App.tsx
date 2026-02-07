@@ -74,6 +74,7 @@ export default function App() {
       osa: Number(row.osa_pct) || 0,
       productUrl: '',
       productImage: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=100&h=100&fit=crop',
+      alignedPrice: Number(row.avg_aligned_price) || 0,
       mrp: Number(row.avg_mrp) || 0,
       sellingPrice: Number(row.avg_selling_price) || 0,
       discount: Number(row.discount_pct) || 0,

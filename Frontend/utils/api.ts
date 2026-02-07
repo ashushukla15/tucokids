@@ -28,6 +28,7 @@ export interface SkuDiagnosticRow {
     status: 'In Stock' | 'OOS';
     gmv_loss: number;
     discount_pct: number;
+    avg_aligned_price: number;
     avg_mrp: number;
     avg_selling_price: number;
     assortment: string;
